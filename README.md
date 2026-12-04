@@ -1,3 +1,7 @@
+> **Backup/clone of [MarshMeadow/Open-Source-Games](https://github.com/MarshMeadow/Open-Source-Games)** — mirrored copy for archival; development happens on the original repo.
+
+---
+
 # Open-Source-Games
 
 Hundreds of open-source games organized by genre.
